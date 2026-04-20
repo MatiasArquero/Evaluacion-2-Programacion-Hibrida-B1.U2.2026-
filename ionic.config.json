@@ -1,0 +1,7 @@
+{
+  "name": "Eva2 ProgHibrida Marquero",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
