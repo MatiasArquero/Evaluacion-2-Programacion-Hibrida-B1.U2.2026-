@@ -1,0 +1,9 @@
+<ion-item lines="full">
+  <ion-label>
+    <h2>"{{ cita.citaTexto }}"</h2>
+    <p>— {{ cita.autor }}</p>
+  </ion-label>
+  <ion-button slot="end" color="danger" fill="clear" (click)="onBorrarClick()">
+    <ion-icon name="trash-outline"></ion-icon>
+  </ion-button>
+</ion-item>

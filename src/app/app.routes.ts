@@ -7,7 +7,19 @@ export const routes: Routes = [
   },
   {
     path: '',
-    redirectTo: 'home',
+    redirectTo: 'citas-aleatorias',
     pathMatch: 'full',
+  },
+  {
+    path: 'gestor-citas',
+    loadComponent: () => import('./pages/gestor-citas/gestor-citas.page').then( m => m.GestorCitasPage)
+  },
+  {
+    path: 'citas-aleatorias',
+    loadComponent: () => import('./pages/citas-aleatorias/citas-aleatorias.page').then( m => m.CitasAleatoriasPage)
+  },
+  {
+    path: 'configuracion',
+    loadComponent: () => import('./pages/configuracion/configuracion.page').then( m => m.ConfiguracionPage)
   },
 ];

@@ -1,0 +1,18 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/citas-aleatorias"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Configuraciones</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-item>
+    <ion-label>Habilitar borrado</ion-label>
+    <ion-toggle 
+      [(ngModel)]="borradoHabilitadoBool" 
+      (ionChange)="setBorradoHabilitado()">
+    </ion-toggle>
+  </ion-item>
+</ion-content>

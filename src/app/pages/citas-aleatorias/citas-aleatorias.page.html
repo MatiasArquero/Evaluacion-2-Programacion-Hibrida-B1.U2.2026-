@@ -1,0 +1,44 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title>Citas Aleatorias</ion-title>
+
+    <ion-buttons slot="end">
+      <ion-button (click)="rutaConfiguracion()">
+        <ion-icon slot="icon-only" name="settings-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card *ngIf="citaAleatoria" class="ion-margin-top">
+    <ion-card-content>
+      <h1 style="text-align: center">
+        "{{ citaAleatoria.citaTexto }}"
+      </h1>
+      <p class="ion-text-end">
+        <strong>{{ citaAleatoria.autor }}</strong>
+      </p>
+
+      <ion-button *ngIf="borradoHabilitadoBool" (click)="eliminar(citaAleatoria)" >
+        <ion-icon slot="start" name="trash-outline"></ion-icon>
+      </ion-button>
+
+    </ion-card-content>
+  </ion-card>
+
+  <div *ngIf="!citaAleatoria" class="ion-text-center">
+    <p>
+      <strong>Presiona el botón ( + ) para agregar tu primera cita.</strong>
+    </p>
+  </div>
+
+  <ion-fab vertical="bottom" horizontal="end" slot="fixed">
+    <ion-fab-button (click)="rutaGestorCitas()">
+      <ion-icon name="add-circle"></ion-icon>
+    </ion-fab-button>
+  </ion-fab>
+
+</ion-content>
